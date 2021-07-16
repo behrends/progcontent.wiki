@@ -34,9 +34,11 @@ Beim Selbststudium sind teilnehmende Personen zum größten Teil auf sich allein
 ## Workshop
 
 Ein Workshop findet gemeinsam mit mehreren Personen entweder virtuell in einer online-Konferenz oder in Präsenz in einem Raum statt (d.h. _synchron_). 
-Sehr wirkungsvoll ist das Format des _Live Codings_, bei dem in kurzen Vorführungen zwischen zehn und 30 Minuten bestimmte Konzepte durch direktes Programmieren gezeigt werden. Dabei beteiligen sich die Teilnehmer aktiv und führen die vorgeführten Programmierschritte bei sich auf dem eigenen Rechner durch. Zusätzlich werden mündliche Erläuterungen oder Skizzen am Whiteboard gegeben und es können jederzeit Fragen gestellt werden. Nach jedem kurzen Inhaltsblock gibt es eine kleine Übung, wodurch die Inhalte angewendet werden und ebenso eine kurze Pause zur Verinnerlichung möglich ist. Werden Übungen als formative Evaluation erstellt (_formative assessment_), so erhält der Vortragende konkrete Rückmeldungen ob und wo es noch Wissenslücken oder Missverständnisse gibt, die ggf. durch abweichende oder ausführliche Erläuterungen geklärt werden können. Hierbei bieten u.a. Fragen im _multiple choice_ Format die Möglichkeit durch bestimmte falsche Antworten nützliche Rückschlüsse zum Wissenstransfer zu erhalten.
+Sehr wirkungsvoll ist das Format des _Live Codings_, bei dem in kurzen Vorführungen zwischen zehn und 30 Minuten bestimmte Konzepte durch direktes Programmieren gezeigt werden. Dabei beteiligen sich die Teilnehmer aktiv und führen die vorgeführten Programmierschritte bei sich auf dem eigenen Rechner durch. Zusätzlich werden mündliche Erläuterungen oder Skizzen am Whiteboard gegeben und es können jederzeit Fragen gestellt werden. 
 
-Workshops können natürlich durch Material Selbststudium ergänzt und vertieft werden (s.o.).
+Nach jedem kurzen Inhaltsblock gibt es eine kleine Übung, wodurch die Inhalte angewendet werden und ebenso eine kurze Pause zur Verinnerlichung möglich ist. Werden Übungen als formative Evaluation erstellt (_formative assessment_), so erhält der Vortragende konkrete Rückmeldungen ob und wo es noch Wissenslücken oder Missverständnisse gibt, die ggf. durch abweichende oder ausführlichere Erläuterungen geklärt werden können. Hierbei bieten u.a. Fragen im _multiple choice_ Format die Möglichkeit durch wohlüberlegte falsche Antworten nützliche Rückschlüsse zum zuvor erfolgten Wissenstransfer zu erhalten.
+
+Workshops können natürlich durch Material des Selbststudiums ergänzt und vertieft werden (s.o.).
 
 ### Formate des begleitenden Materials 
 
@@ -46,4 +48,10 @@ Workshops können natürlich durch Material Selbststudium ergänzt und vertieft 
 Für das Live Coding sind inhaltliche Notizen (_lecture notes_) für den „roten Faden“ nützlich. Beispiele sollten vordefiniert sein. Auch ist es nützlich, die geplante Zeit für die Vorführung und anschließende Übungen festzulegen.
 
 Teilnehmer eines Workshops müssen in der Lage sein, die Details für die wichtigsten Konzepte (z.B. Syntax eines Programmierkonstrukts) schnell nachzuschlagen, damit die Übungen eigenständig durchgeführt werden können. Hierbei helfen Referenzen, Sammlung von Kernpunkten (_key points_) und ein Glossar. Nach den Sitzungen im Workshop kann auch Material für das Selbststudium nützlich für eine Wiederholung und Vertiefung sein.
+
+## Quellen
+
+* [Teaching Tech Together](https://teachtogether.tech/)
+* [The Carpentries: Instructor Training](https://carpentries.github.io/instructor-training/)
+* [The Carpentries Handbook](https://docs.carpentries.org)
 
