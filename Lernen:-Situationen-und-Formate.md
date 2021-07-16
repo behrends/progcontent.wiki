@@ -7,8 +7,17 @@ Für verschiedene Situationen gibt es verschiedene geeignete Formate um zu lerne
 
 ## Selbststudium
 
-Im Hochschulumfeld wird das Selbststudium einerseits benötigt, um die nötigen Voraussetzungen für eine Veranstaltung zu erwerben (z.B. ein Vorkurs in Mathematik oder Programmieren). 
+Im Hochschulumfeld wird das Selbststudium einerseits benötigt, um die nötigen Voraussetzungen für eine Veranstaltung zu erwerben (z.B. ein Vorkurs in Mathematik oder Programmieren). Andererseits findet Selbststudium begleitend zu einer Veranstaltung statt, um bestimmte Inhalte zu vertiefen oder zu erweitern. Denkbar ist auch, dass eine Vorbereitung für kommende Inhalte nötig ist. Diese Art von Selbststudium können wie klassische „Hausaufgaben“ aufgefasst werden.
+ 
+Berufstätige, Interessierte, Hobby
 
+### Formate
+
+* Text (gedrucktes Buch, PDF-Dokument, Webseite)
+* Videokurs
+* Mischung aus Text, Videos, interaktiven Beispielen (z.B. eingebettetes HTML)
+
+Jeweils mit Übungen (_formative assessments_)
 
 ## Workshop
 
