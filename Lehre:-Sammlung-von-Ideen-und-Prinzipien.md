@@ -1,3 +1,5 @@
+**TODO:** In verschiedene Themen/Bereiche aufsplitten und strukturieren?
+
 Viele Ideen stammen aus [The Carpentries: Instructor Training](https://carpentries.github.io/instructor-training/). Nützlich sind auch [Teaching Tech Together](http://teachtogether.tech/en/index.html) und [The Carpentries: Glossary (Instructor Training)](https://carpentries.github.io/instructor-training/glossary/index.html).
 
 **Vorbereitung eines Workshops**
