@@ -12,6 +12,12 @@ Quelle: [The Carpentries: Preparing to Teach (Instructor Training)](https://carp
 
 Damit ein Workshop gelingt, ist es sehr wichtig, bereits beim ersten Termin für einen gelungen Auftakt zu sorgen. Es gibt klare Ziele bei der Workshop-Einleitung und mehrere Bestandteile, um diese Ziele zu erreichen, siehe [The Carpentries: Workshop Introduction (Instructor Training)](https://carpentries.github.io/instructor-training/23-introductions/index.html)
 
+**In Präsenz: Laptop und Tablet/Laptop**
+
+* MacBook: Live Coding am Beamer
+* Tablet: Notizen/Etherpad
+* Lenovo: Notizen/Etherpad
+
 **Etherpad nutzen?**
 
 * Gemeinsame Notizen, z.B. für URLs oder Code-Fragmente
