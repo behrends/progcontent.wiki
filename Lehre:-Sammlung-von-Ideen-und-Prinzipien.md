@@ -2,8 +2,9 @@ Viele Ideen stammen aus [The Carpentries: Instructor Training](https://carpentri
 
 **Vorbereitung eines Workshops**
 
-Für _Reverse Instructional Design_ und Lernziele mittels _Bloom's Taxonomy_ siehe [The Carpentries: 
-Preparing to Teach (Instructor Training)](https://carpentries.github.io/instructor-training/15-lesson-study/index.html)
+> When sitting down to plan a course or workshop, it might be tempting to dive into reviewing the content, questioning your understanding, and anticipating questions that learners might have for you. While it is good to prepare your content, this approach can take you down extended rabbit-holes in which you anticipate and research questions that only an expert would think to ask, and never get around to thinking about how to get your learners from one point to the next, and how to know when they have gotten there.
+
+Quelle: [The Carpentries: Preparing to Teach (Instructor Training)](https://carpentries.github.io/instructor-training/15-lesson-study/index.html) mit Ansätzen für _Reverse Instructional Design_ und Lernzielen mittels _Bloom's Taxonomy_.
 
 **Beginn eines Workshops: Einleitung**
 
