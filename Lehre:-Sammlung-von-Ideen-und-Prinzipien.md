@@ -1,6 +1,12 @@
-**Beginn eines Workshop: Einleitung**
+**Beginn eines Workshops: Einleitung**
 
 Damit ein Workshop gelingt, ist es sehr wichtig, bereits beim ersten Termin für einen gelungen Auftakt zu sorgen. Es gibt klare Ziele bei der Workshop-Einleitung und mehrere Bestandteile, um diese Ziele zu erreichen, siehe [The Carpentries: Workshop Introduction (Instructor Training)](https://carpentries.github.io/instructor-training/23-introductions/index.html)
+
+**Konfiguration: Probleme und Lösungen**
+
+Dies könnte nützlich sein (Tastaturen, Windows, usw).
+
+[Beispiel von The Carpentries: Configuration Problems and Solutions](https://github.com/carpentries/workshop-template/wiki/Configuration-Problems-and-Solutions)
 
 **Programmieren == Problem lösen**
 
