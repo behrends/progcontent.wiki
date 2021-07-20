@@ -27,3 +27,13 @@ Quelle: [Software Carpentry: Programming with Python (Instructor Notes)](https:/
 > Our teaching order tries to show practical uses of every idea as soon as it is introduced; instructors should <ins>resist the temptation to explain the “other 90%”</ins> of the language as well.
 
 Quelle: [Software Carpentry: Programming with Python (Instructor Notes)](https://swcarpentry.github.io/python-novice-inflammation/guide/#overall)
+
+**Feedback loops**
+
+> Giving each learner two sticky notes of different colors allows instructors to do quick true/false questions as they’re teaching. It also allows real-time feedback during hands-on work: learners can put a green sticky note on their laptop when they have something completed, or a red one when they need help.
+
+> We also use them as minute cards: before each break, learners take a minute to write one thing they’ve learned on the green sticky note, and one thing they found confusing (or too fast or too slow) on the red. It only takes a couple of minutes to collate these, and allows the instructors to adjust to learners’ interests and speed.
+
+> We frequently also ask for summary feedback at the end of each day. The instructors ask the learners to alternately give one positive and one negative point about the day, without repeating anything that has already been said. This requirement forces people to say things they otherwise might not: once all the “safe” feedback has been given, participants will start saying what they really think.
+
+Quelle: [Greg Wilson, Software Carpentry: lessons learned](https://f1000research.com/articles/3-62/v2)
