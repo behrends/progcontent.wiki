@@ -1,3 +1,10 @@
+Viele Ideen stammen aus [The Carpentries: Instructor Training](https://carpentries.github.io/instructor-training/).
+
+**Vorbereitung eines Workshops**
+
+Für _Reverse Instructional Design_ und Lernziele mittels _Bloom's Taxonomy_ siehe [The Carpentries: 
+Preparing to Teach (Instructor Training)](https://carpentries.github.io/instructor-training/15-lesson-study/index.html)
+
 **Beginn eines Workshops: Einleitung**
 
 Damit ein Workshop gelingt, ist es sehr wichtig, bereits beim ersten Termin für einen gelungen Auftakt zu sorgen. Es gibt klare Ziele bei der Workshop-Einleitung und mehrere Bestandteile, um diese Ziele zu erreichen, siehe [The Carpentries: Workshop Introduction (Instructor Training)](https://carpentries.github.io/instructor-training/23-introductions/index.html)
