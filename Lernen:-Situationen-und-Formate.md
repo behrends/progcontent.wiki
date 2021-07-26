@@ -2,7 +2,7 @@
 
 **Vorbemerkung:** Diese Überlegungen betreffen Fächer der Informatik, die das Lernziel haben, praktische Kompetenzen zu vermitteln (z.B. Programmieren, Web- und App-Entwicklung oder Datenbanken).
 
-In verschiedenen Situationen gibt es unterschiedlich geeignete Formate, um zu lernen. Folgende Situationen werden wir betrachten:
+In verschiedenen Situationen gibt es unterschiedlich geeignete Formate, um zu lernen (siehe dazu auch [[Lernquadranten|Lernquadranten]]). Folgende Situationen werden wir betrachten:
 
 * Selbststudium: eigenständiges, individuelles Lernen im passenden Tempo (_asynchron_)
 * Workshop: interaktive Vorführungen zum Mitmachen (_Live Coding_) mit mehreren Teilnehmern im online-Format oder in Präsenz (_synchron_)
