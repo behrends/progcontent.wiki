@@ -1,6 +1,6 @@
 ![Lernquadranten](https://github.com/behrends/progcontent/blob/main/public/images/learning_quadrants.png)
 
-## Ergänzungen
+## Additional remarks
 
 ### Tutorials
 
