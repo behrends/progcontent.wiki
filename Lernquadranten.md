@@ -2,6 +2,8 @@
 
 ## Additional remarks
 
+refer also to [[Lernen: Situationen und Formate|Lernen:-Situationen-und-Formate]]
+
 ### Tutorials
 
 - learning by doing
