@@ -1,0 +1,33 @@
+![Lernquadranten](https://github.com/behrends/progcontent/blob/main/public/images/learning_quadrants.png)
+
+## Ergänzungen
+
+### Tutorials
+
+- learning by doing
+- live coding videos
+- blog posts
+- WHAT?
+
+### How-To-Guides
+
+- useful in specific situations
+- cover frequent use cases
+- step-by-step instructions
+- WHEN?
+
+### Reference
+
+- api-docs (see also [DevDocs.io](https://devdocs.io))
+- structured and searchable documentation/manual
+- glossary
+- cheat sheet
+- HOW?
+
+### Explanation
+
+- abstract concepts
+- background information
+- deep dive
+- WHY?
+
