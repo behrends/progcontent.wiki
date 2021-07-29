@@ -4,6 +4,8 @@
 
 refer also to [[Lernen: Situationen und Formate|Lernen:-Situationen-und-Formate]]
 
+Keep in mind that, as a programmer, both knowledge and skills are needed and acquired in different ways.
+
 ### Tutorials
 
 - learning by doing
